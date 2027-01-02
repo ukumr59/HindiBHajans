@@ -1,5 +1,5 @@
 {
-  "workflow_run_id": "53049236272",
+  "workflow_run_id": "53210559513",
   "workflow": "bhajan-daily-production",
   "model": "EchoMimicV3-Flash",
   "gpu_provider": "Kaggle-free-T4",
